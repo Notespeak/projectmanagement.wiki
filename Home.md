@@ -154,7 +154,7 @@
 
 ### 8. Демонстрация реализации (личная страница)
 
-Личная страница на [**Github**](https://github.com/KomaR1/Stonks/wiki/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%BE%D0%B9-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82)
+Личная страница на [**Github**](https://github.com/Notespeak/projectmanagement/wiki)
 
 ### 9. Подготовка к интерпретации построенных моделей
 
