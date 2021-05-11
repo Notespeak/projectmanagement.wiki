@@ -130,10 +130,10 @@
 
 * **Описываемый объект:** База данных приложения
 
-* [**Диаграмма UML Class:**](https://github.com/KomaR1/Stonks/blob/main/%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BA%D0%B8/ERD.txt)
+* [**Диаграмма UML Class:**](https://github.com/Notespeak/projectmanagement/blob/master/kurs/erd/erd.txt)
 
 <p align="center">
-  <img src="http://www.plantuml.com/plantuml/png/lPB1Ri8m38RFv2bodiGBS6Bi0IPDcdQiJEAr4KdSESwcQkBTbz823N3UgUqNk__lFzuc0POSl4e75tjW2DfuI4d_gjKEpA5boj6-a2VM7vqJLAjdPlgPoCwNab98R96NwAWwPr4RnyRZz1vGEh99gUd_xmbvLD5QEzjalT5xrnRcm8_CK-jYWKdOnNOaVUcg01Y39nHps2EFwDDHtTDHn49S56nBoN4MV-sHGOZJF-kFgEI3rwAZEbjYYrS_Ski7iX1NMZJFK0bQ46mCOtbiJXzNIA7tkCICYJ8RhAVwoX35oL1f9O4Mbw2UOYI6ajHXz304ZDB8q6Dj4htxHXxkJuh9iIKzoEVjulQS4Tzc525WK-SHG4x7TrQR7hbf6K9b-U7mzpSsxUvw_JJVcfhtgOONnqkunMXpy7y0">
+  <img src="https://github.com/Notespeak/projectmanagement/blob/master/kurs/erd/erd.png">
 </p>
 
 ### 6. Описание алгоритма [✋](https://github.com/stankin/design-part-2/wiki/LR-3) в формате UML (Sequence) [✋](https://github.com/stankin/design-part-2/wiki/LR-6)
