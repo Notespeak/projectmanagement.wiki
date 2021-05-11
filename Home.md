@@ -61,7 +61,7 @@
 
 ### 4. Описание выбранного процесса [✋](https://github.com/stankin/design-part-2/wiki/LR-3) в формате прецедента (Use Case) [✋](https://github.com/stankin/design-part-2/wiki/LR-4)
 
-[Диаграмма UML Use Case](https://github.com/KomaR1/Stonks/blob/main/%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BA%D0%B8/UML-Usecase.PNG)
+[Диаграмма UML Use Case](https://github.com/Notespeak/projectmanagement/blob/master/kurs/uml/uml.png)
 
 **4.1 Идентификатор прецедента:** A4
 
