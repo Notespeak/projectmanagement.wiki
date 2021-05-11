@@ -140,9 +140,9 @@
 
 * **Описываемые процессы и потоки данных:** А1 "Обработать запрос", А2 "Создать личный кабинет", А3 "Войти в систему"
 
-* [**Диаграмма UML Sequence:**](https://github.com/KomaR1/Stonks/blob/main/%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BA%D0%B8/UML6.txt)
+* [**Диаграмма UML Sequence:**](https://github.com/Notespeak/projectmanagement/blob/master/kurs/uml-s/uml-s.txt)
 
-![p6](http://www.plantuml.com/plantuml/png/jLFDRjDW4Bn_Jx7g7N7dW7WGBfzhHqIGf79ipgwZ5X154QWI4WT-40_Wc9eOD_do2hjlnAnT9r-jm8rBcqyxExCxituoJsoSf9CNPlvyF3spiPtGP3QTdJwBPvE8aZYDZB6doImc_iItN7F5Myd9pYarW2VZq_6PdIPqmZyaOwT5XV3DYM960ynxUSUDLmzCQ1CRs7caHIvupGNn3NvimVHMBbfKQ4nA3nxJY1uHVqHnfr9oJa0L9EUGNNTDEj_JAM_OuLtfl3hy-ALD8imosfDynfIDP538vGeC-9Tr_N8f2p2KSj5o50zHgFWdrpr8BY5IatBBAtGu51qw6lIlKDfo1V824_jYkvQ_v6Qmt_4L1kmq9FSs-Q9MWBYIh2ClkTJ91pfTHz2EmojWbSz9tYEuyk2jXpkmtCeLnbBwGcF5UtdmCp21SeP7Gy7BcqiMWwLBGjhN1wxGXFUvr6yautTraA1tLAbpWiQAP043TtY_RXtxJRpkERWsOUJ917lZlcEVHaEzss_Pdu5J7_ske3ClrQvlx5HItd3LH-MwPH6EB2LNVRYtLaRDMn7rCE0QY7ydxEkF_FF_q1scMWXITKc3sSZ2EtGlx6iluFyPgH_byPpmHpF_MnnVzUENJ4CyMAko_QVeXQ2qxkwAV-tHQeKkfTU0FY-2Mjto3DyCxQxksVq7)
+![p6](https://github.com/Notespeak/projectmanagement/blob/master/kurs/uml-s/uml-s.png)
 
 ### 7. Описание состава [✋](https://github.com/stankin/design-part-2/wiki/LR-3) в формате UML (Component) [✋](https://github.com/stankin/design-part-2/wiki/LR-7)
 
