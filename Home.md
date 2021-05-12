@@ -51,17 +51,16 @@
 
 **Конфигурация технических средств:** Jetbrains IDE, ПК с любой операционной системой с поддержкой GUI, MongoDB
 
-**Конфигурация программных средств:** двухуровневая: клиент, сервер для БД
-
+**Конфигурация программных средств:** Многоуровневая
 **Допустимые виды хранилищ и их размещение:** БД под управлением MongoDB, файлы формата .stl, .obj, .stp
 
 * **Автоматизация процесса А31**
 
-![none](https://github.com/KomaR1/Stonks/blob/main/%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BA%D0%B8/%D0%90%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20%D0%9024.PNG)
+![none](https://github.com/Notespeak/projectmanagement/blob/master/kurs/idef0/A31.png)
 
 * **Автоматизация процесса А33**
 
-![none](https://github.com/KomaR1/Stonks/blob/main/%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BA%D0%B8/%D0%90%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20%D0%9034.PNG)
+![none](https://github.com/Notespeak/projectmanagement/blob/master/kurs/idef0/A33.png)
 
 ### 4. Описание выбранного процесса [✋](https://github.com/stankin/design-part-2/wiki/LR-3) в формате прецедента (Use Case) [✋](https://github.com/stankin/design-part-2/wiki/LR-4)
 
