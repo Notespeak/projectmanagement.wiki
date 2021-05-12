@@ -231,7 +231,7 @@
 
 Стандарт цели: определение процессов требующих повышения качества.
 
-![none](https://github.com/KomaR1/Stonks/blob/main/%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BA%D0%B8/UFP.PNG)
+![none]()
 
 Способ получения: извлечение из диаграмм IDEF0 и DFD.
 
@@ -253,11 +253,11 @@
 
 **Расчет сложности разработки методом FPA IFPUG:**
 
-![none](https://github.com/KomaR1/Stonks/blob/main/%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BA%D0%B8/FPA.PNG)
+![none]()
 
 **Расчет трудозатрат на разработку «с нуля» методом COCOMO II:**
 
-![none](https://github.com/KomaR1/Stonks/blob/main/%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BA%D0%B8/COCOMO.PNG)
+![none]()
 
 **ВЫВОДЫ** ( НЕ ГОТОВО!)
 
