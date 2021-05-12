@@ -25,23 +25,27 @@
 
 * **Диаграмма А0**
 
-![none](https://github.com/KomaR1/Stonks/blob/main/%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BA%D0%B8/A00.PNG)
+![none](https://github.com/Notespeak/projectmanagement/blob/master/kurs/idef0/A-0.png)
 
-* **Диаграмма А1-А5**
+* **Декомпозиция А0**
 
-![none](https://github.com/KomaR1/Stonks/blob/main/%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BA%D0%B8/A1-A5.PNG)
+![none](https://github.com/Notespeak/projectmanagement/blob/master/kurs/idef0/A-0D.png)
 
-* **Диаграмма А21-А24**
+* **Декомпозиция  А1**
 
-![none](https://github.com/KomaR1/Stonks/blob/main/%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BA%D0%B8/A21-A24.PNG)
+![none](https://github.com/Notespeak/projectmanagement/blob/master/kurs/idef0/A-1.png)
 
-* **Диаграмма А31-А34**
+* **Декомпозиция А2**
 
-![none](https://github.com/KomaR1/Stonks/blob/main/%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BA%D0%B8/A31-A34.PNG)
+![none](https://github.com/Notespeak/projectmanagement/blob/master/kurs/idef0/A-2D.png)
 
-* **Диаграмма A41-A43**
+* **Декомпозиция А3**
 
-![none](https://github.com/KomaR1/Stonks/blob/main/%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BA%D0%B8/A41-A43.PNG)
+![none](https://github.com/Notespeak/projectmanagement/blob/master/kurs/idef0/A3-D.png)
+
+* **Декомпозиция A4**
+
+![none](https://github.com/Notespeak/projectmanagement/blob/master/kurs/idef0/A4-D.png)
 
 ### 3. Функциональное моделирование программных и информационных средств (DFD) [✋](https://github.com/stankin/design-part-2/wiki/LR-2)
 
@@ -51,11 +55,11 @@
 
 **Допустимые виды хранилищ и их размещение:** БД под управлением MongoDB, файлы формата .stl, .obj, .stp
 
-* **Автоматизация процесса А24**
+* **Автоматизация процесса А31**
 
 ![none](https://github.com/KomaR1/Stonks/blob/main/%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BA%D0%B8/%D0%90%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20%D0%9024.PNG)
 
-* **Автоматизация процесса А34**
+* **Автоматизация процесса А33**
 
 ![none](https://github.com/KomaR1/Stonks/blob/main/%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BA%D0%B8/%D0%90%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20%D0%9034.PNG)
 
