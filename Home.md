@@ -66,7 +66,7 @@
 
 [Диаграмма UML Use Case](https://github.com/Notespeak/projectmanagement/blob/master/kurs/uml/uml.png)
 
-**4.1 Идентификатор прецедента:** A1d
+**4.1 Идентификатор прецедента:** A0D
 
 **4.2 Название прецедента:** Обработать заявку
 
