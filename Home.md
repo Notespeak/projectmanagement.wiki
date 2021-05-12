@@ -33,7 +33,7 @@
 
 * **Декомпозиция  А1**
 
-![none](https://github.com/Notespeak/projectmanagement/blob/master/kurs/idef0/A-1.png)
+![none](https://github.com/Notespeak/projectmanagement/blob/master/kurs/idef0/A-1D.png)
 
 * **Декомпозиция А2**
 
