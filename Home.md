@@ -145,9 +145,9 @@
 
 * **Описываемые процессы и потоки данных:**  А31
 
-* [**Диаграмма UML Sequence:**](https://github.com/Notespeak/projectmanagement/blob/master/kurs/uml-s/uml-s.txt)
+* [**Диаграмма UML Sequence:**](https://github.com/Notespeak/projectmanagement/blob/master/kurs/uml-s/uml-s-v2.txt)
 
-![p6](https://github.com/Notespeak/projectmanagement/blob/master/kurs/uml-s/uml-s.png)
+![p6](https://github.com/Notespeak/projectmanagement/blob/master/kurs/uml-s/uml-s-v2.png)
 
 ### 7. Описание состава [✋](https://github.com/stankin/design-part-2/wiki/LR-3) в формате UML (Component) [✋](https://github.com/stankin/design-part-2/wiki/LR-7)
 
