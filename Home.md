@@ -143,7 +143,7 @@
 
 ### 6. Описание алгоритма [✋](https://github.com/stankin/design-part-2/wiki/LR-3) в формате UML (Sequence) [✋](https://github.com/stankin/design-part-2/wiki/LR-6)
 
-* **Описываемые процессы и потоки данных:** А1 "Обработать запрос", А2 "Создать личный кабинет", А3 "Войти в систему"
+* **Описываемые процессы и потоки данных:**  А31
 
 * [**Диаграмма UML Sequence:**](https://github.com/Notespeak/projectmanagement/blob/master/kurs/uml-s/uml-s.txt)
 
