@@ -231,7 +231,7 @@
 
 Стандарт цели: определение процессов требующих повышения качества.
 
-![none]()
+![none](https://github.com/Notespeak/projectmanagement/blob/master/kurs/calc/1.png)
 
 Способ получения: извлечение из диаграмм IDEF0 и DFD.
 
