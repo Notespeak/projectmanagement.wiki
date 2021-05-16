@@ -254,11 +254,11 @@
 
 **Расчет сложности разработки методом FPA IFPUG:**
 
-![https://github.com/Notespeak/projectmanagement/blob/master/kurs/calc/2.png]()
+![](https://github.com/Notespeak/projectmanagement/blob/master/kurs/calc/2.png)
 
 **Расчет трудозатрат на разработку «с нуля» методом COCOMO II:**
 
-![https://github.com/Notespeak/projectmanagement/blob/master/kurs/calc/3.png]()
+![](https://github.com/Notespeak/projectmanagement/blob/master/kurs/calc/3.png)
 
 **ВЫВОДЫ** 
 
