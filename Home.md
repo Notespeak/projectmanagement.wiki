@@ -151,7 +151,7 @@
 
 * **Диаграмма UML Component:**
 
-![p7](http://www.plantuml.com/plantuml/png/HOz12i9034NtSuhGVQyWLRfn8HIAgz95R6CfT39b4WKH3-EDF9BfEE0cX7pU-wGInQWtlpWE8q5He-85XQ2bUATOmDC1r0SeeRDvGiQ9FB52-n0btxkNo-IHho5wr3bm3XEST-CtDJGn32GoyzHRrcKBbENEMlwovlF-qMUXk9NlrtMPXsHFu7PFMFORMX6FziWN)
+![p7](https://github.com/Notespeak/projectmanagement/blob/master/kurs/uml-c/uml-c.png)
 
 ### 8. Демонстрация реализации (личная страница)
 
