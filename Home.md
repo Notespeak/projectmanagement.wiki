@@ -25,27 +25,27 @@
 
 * **Диаграмма А0**
 
-![none](https://github.com/Notespeak/projectmanagement/blob/master/kurs/idef0/A-0.png)
+![none](https://github.com/Notespeak/projectmanagement/blob/master/kurs/idef0/01_A0.png)
 
 * **Декомпозиция А0**
 
-![none](https://github.com/Notespeak/projectmanagement/blob/master/kurs/idef0/A-0D.png)
+![none](https://github.com/Notespeak/projectmanagement/blob/master/kurs/idef0/02_A0.png)
 
 * **Декомпозиция  А1**
 
-![none](https://github.com/Notespeak/projectmanagement/blob/master/kurs/idef0/A-1D.png)
+![none](https://github.com/Notespeak/projectmanagement/blob/master/kurs/idef0/03_A1.png)
 
 * **Декомпозиция А2**
 
-![none](https://github.com/Notespeak/projectmanagement/blob/master/kurs/idef0/A-2D.png)
+![none](https://github.com/Notespeak/projectmanagement/blob/master/kurs/idef0/04_A2.png)
 
 * **Декомпозиция А3**
 
-![none](https://github.com/Notespeak/projectmanagement/blob/master/kurs/idef0/A3-D.png)
+![none](https://github.com/Notespeak/projectmanagement/blob/master/kurs/idef0/05_A3.png)
 
 * **Декомпозиция A4**
 
-![none](https://github.com/Notespeak/projectmanagement/blob/master/kurs/idef0/A4-D.png)
+![none](https://github.com/Notespeak/projectmanagement/blob/master/kurs/idef0/08_A4.png)
 
 ### 3. Функциональное моделирование программных и информационных средств (DFD) [✋](https://github.com/stankin/design-part-2/wiki/LR-2)
 
@@ -56,15 +56,15 @@
 
 * **Автоматизация процесса А31**
 
-![none](https://github.com/Notespeak/projectmanagement/blob/master/kurs/idef0/A31.png)
+![none](https://github.com/Notespeak/projectmanagement/blob/master/kurs/idef0/06_A31.png)
 
 * **Автоматизация процесса А33**
 
-![none](https://github.com/Notespeak/projectmanagement/blob/master/kurs/idef0/A33.png)
+![none](https://github.com/Notespeak/projectmanagement/blob/master/kurs/idef0/07_A33.png)
 
 ### 4. Описание выбранного процесса [✋](https://github.com/stankin/design-part-2/wiki/LR-3) в формате прецедента (Use Case) [✋](https://github.com/stankin/design-part-2/wiki/LR-4)
 
-[Диаграмма UML Use Case](https://github.com/Notespeak/projectmanagement/blob/master/kurs/uml/uml.png)
+[Диаграмма UML Use Case](https://github.com/Notespeak/projectmanagement/blob/master/kurs/uml/umlv2.png)
 
 **4.1 Идентификатор прецедента:** A32
 
