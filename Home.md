@@ -152,7 +152,7 @@
 
 ### 8. Демонстрация реализации (личная страница)
 
-Личная страница на [**Github**](https://github.com/Notespeak/projectmanagement/wiki)
+Личная страница на [**Github**](https://notespeak.github.io/labsweb/#!/topics)
 
 ### 9. Подготовка к интерпретации построенных моделей
 
