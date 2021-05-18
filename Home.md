@@ -254,7 +254,7 @@
 ![](https://github.com/Notespeak/projectmanagement/blob/master/kurs/calc/3.png)
 
 **10.5 План-факт сравнение для затрат на реализацию:**
-![](https://docs.google.com/spreadsheets/d/14zHITbhf3L0thqi4B9MFxybmuZqB4eCkjwUlEmXVR4s/edit?usp=sharing)
+(https://docs.google.com/spreadsheets/d/14zHITbhf3L0thqi4B9MFxybmuZqB4eCkjwUlEmXVR4s/edit?usp=sharing)
 
 **ВЫВОДЫ** 
 
